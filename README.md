@@ -161,8 +161,8 @@ pinned library versions.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Yamini2007/customer-churn-prediction.git
-cd customer-churn-prediction
+git clone https://github.com/Yamini2007/customer-churn-prediction-project.git
+cd customer-churn-prediction-project
 ```
 
 ### 2. Create a virtual environment and install dependencies
