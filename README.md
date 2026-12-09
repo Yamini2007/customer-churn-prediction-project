@@ -7,9 +7,8 @@ account, service, and billing information.
 Built with: **Python, Pandas, Scikit-learn, XGBoost, Matplotlib/Seaborn,
 SciPy, and Streamlit.**
 
-<!-- After deploying, uncomment this line and add your link:
+
 **Live app:** https://customer-churn-prediction-project-mzzbwdmsebjhbx7ddcyz9g.streamlit.app/
--->
 
 ---
 
